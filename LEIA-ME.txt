@@ -1,0 +1,14 @@
+MACRO RECORDER PRO
+
+COMO USAR (programa pronto)
+  F9  grava / para a gravação      F10  reproduz / para
+  F11 pausa / continua             F12  PARA TUDO (emergência)
+  (os atalhos podem ser trocados em "Opções")
+
+PARA GERAR O .EXE
+  Opção A (sem instalar nada): suba esta pasta num repositório do GitHub.
+          Aba Actions > "Compilar MacroRecorderPro.exe" > baixe o artefato.
+  Opção B: no Windows, com Python instalado, dê dois cliques em build.bat.
+          O arquivo sai em dist\MacroRecorderPro.exe.
+
+DADOS: ficam na pasta MacroRecorderPro_dados ao lado do .exe (versão portátil).
